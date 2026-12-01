@@ -48,7 +48,7 @@ usb0 up makes Windows see the RNDIS adapter as connected. Give it no IP, and don
 sipa_usb0 up and in br0 carries the data, and dnsmasq's existing DHCP on br0 serves the PC (192.168.1.100 to 200).
 On the Windows side nothing special is needed. The "Remote NDIS based Internet Sharing Device" adapter just needs to be set to obtain an address automatically.
 
-This Command Seve onto Ram Memory and When Reboot Clean 
+This Command Save onto Ram Memory and When Reboot Clean 
 
 # Making it survive reboots
 ```
@@ -72,6 +72,10 @@ chmod +x /usr/bin/test_entry.sh
 sync
 mount -o remount,ro /
 ```
+
+# Result
+
+<img width="359" height="450" alt="4" src="https://github.com/user-attachments/assets/a76bbf2c-6ab2-46f3-9c4b-ad917c2b6cd6" />
 
 
 
