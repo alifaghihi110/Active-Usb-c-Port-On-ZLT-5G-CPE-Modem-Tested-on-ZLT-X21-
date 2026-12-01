@@ -20,19 +20,24 @@ I Trying To Use This Port For Connect To internet Like LAN and WiFi
 
 <img width="270" height="213" alt="2" src="https://github.com/user-attachments/assets/b489bd01-6756-447e-994b-c63306400aad" />
 
-#Time to login ADB 
+# Time to login ADB 
+
 try to login with root username: superadmin password: ******
 
 <img width="897" height="395" alt="3" src="https://github.com/user-attachments/assets/cd035782-d36a-4fa7-9c9d-e87b483b7ea3" />
 
 
 
-adb devices
-adb shell
+C:\windows\system32>adb devices
+
+C:\windows\system32>adb shell
 
 Login:superadmin
+
 Password:sh-4.4#
+
 sh-4.4# uname -a
+
 Linux udx710-module-pi 4.14.98 #1 SMP PREEMPT Thu Jun 23 08:12:36 UTC 2022 aarch64 GNU/Linux
 
 
@@ -48,7 +53,7 @@ usb0 up makes Windows see the RNDIS adapter as connected. Give it no IP, and don
 sipa_usb0 up and in br0 carries the data, and dnsmasq's existing DHCP on br0 serves the PC (192.168.1.100 to 200).
 On the Windows side nothing special is needed. The "Remote NDIS based Internet Sharing Device" adapter just needs to be set to obtain an address automatically.
 
-This Command Save onto Ram Memory and When Reboot Clean 
+This Commands Saved onto Ram Memory and When Reboot Clean 
 
 # Making it survive reboots
 ```
