@@ -1,6 +1,6 @@
 # Active Usb-c Port On ZLT 5G CPE Modem Tested on ZLT X21
 
-by default Usb-c in ZLT Modem is an engineering and diagnostics feature (AT, DIAG and LOG ports)
+by default Usb-c in ZLT Modem is an engineering and diagnostics feature (AT, DIAG and LOG ports,Firmware Restore)
 
 
 I Trying To Use This Port For Connect To internet Like LAN and WiFi
