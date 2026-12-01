@@ -2,6 +2,7 @@
 
 by default Usb-c in ZLT Modem is an engineering and diagnostics feature (AT, DIAG and LOG ports,Firmware Restore)
 
+This port USB 2.0 high-speed And Max Speed Is 480Mb Lan is 1Gb
 
 I Trying To Use This Port For Connect To internet Like LAN and WiFi
 
