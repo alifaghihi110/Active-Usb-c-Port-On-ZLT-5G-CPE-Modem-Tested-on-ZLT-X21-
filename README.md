@@ -4,6 +4,10 @@ by default Usb-c in ZLT Modem For Debug And Restore Firmware
 
 I Trying To Use This Port For Connect To internet Like LAN and WiFi
 
+
+<img width="1222" height="743" alt="5" src="https://github.com/user-attachments/assets/be520189-614c-4121-a553-4af3cd2a8e9c" />
+
+
 # WebGUI
 
 1- Login to Web GUI via https://192.168.1.1/index.html
