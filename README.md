@@ -62,6 +62,9 @@ On the Windows side nothing special is needed. The "Remote NDIS based Internet S
 This Commands Saved onto Ram Memory and When Reboot Clean 
 
 # Making it survive reboots
+
+Copy and Paste On shell (sh-4.4#)
+
 ```
 cat > /mnt/data/usb_up.sh <<'EOF'
 #!/bin/sh
